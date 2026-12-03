@@ -22,8 +22,10 @@
   <img src="https://skillicons.dev/icons?i=fastapi" width="40"/>
   <img src="https://skillicons.dev/icons?i=flask" width="40"/>
   <img src="https://skillicons.dev/icons?i=js" width="40"/>
+  <img src="https://skillicons.dev/icons?i=ts" width="40"/>
   <img src="https://skillicons.dev/icons?i=nodejs" width="40"/>
   <img src="https://skillicons.dev/icons?i=react" width="40"/>
+  <img src="https://skillicons.dev/icons?i=nextjs" width="40"/>
   <img src="https://skillicons.dev/icons?i=vite" width="40"/>
   <img src="https://skillicons.dev/icons?i=tailwind" width="40"/>
   <img src="https://skillicons.dev/icons?i=java" width="40"/>
@@ -36,12 +38,16 @@
   <img src="https://skillicons.dev/icons?i=supabase" width="40"/>
   <img src="https://skillicons.dev/icons?i=firebase" width="40"/>
   <img src="https://skillicons.dev/icons?i=rabbitmq" width="40"/>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=celery" width="40"/>
   <img src="https://skillicons.dev/icons?i=docker" width="40"/>
+  <img src="https://skillicons.dev/icons?i=kubernetes" width="40"/>
   <img src="https://skillicons.dev/icons?i=nginx" width="40"/>
   <img src="https://skillicons.dev/icons?i=githubactions" width="40"/>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=sentry" width="40"/>
   <img src="https://skillicons.dev/icons?i=gitlab" width="40"/>
   <img src="https://skillicons.dev/icons?i=git" width="40"/>
   <img src="https://skillicons.dev/icons?i=linux" width="40"/>
+  <img src="https://skillicons.dev/icons?i=aws" width="40"/>
   <img src="https://skillicons.dev/icons?i=vercel" width="40"/>
   <img src="https://skillicons.dev/icons?i=netlify" width="40"/>
   <img src="https://skillicons.dev/icons?i=heroku" width="40"/>
@@ -49,13 +55,17 @@
   <img src="https://skillicons.dev/icons?i=tensorflow" width="40"/>
   <img src="https://skillicons.dev/icons?i=sklearn" width="40"/>
   <img src="https://skillicons.dev/icons?i=opencv" width="40"/>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=jupyter" width="40"/>
   <img src="https://go-skill-icons.vercel.app/api/icons?i=pandas" width="40"/>
   <img src="https://go-skill-icons.vercel.app/api/icons?i=numpy" width="40"/>
   <img src="https://go-skill-icons.vercel.app/api/icons?i=mlflow" width="40"/>
   <img src="https://go-skill-icons.vercel.app/api/icons?i=streamlit" width="40"/>
   <img src="https://go-skill-icons.vercel.app/api/icons?i=langchain" width="40"/>
   <img src="https://go-skill-icons.vercel.app/api/icons?i=huggingface" width="40"/>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=groq" width="40"/>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=claude" width="40"/>
   <img src="https://go-skill-icons.vercel.app/api/icons?i=neo4j" width="40"/>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=websocket" width="40"/>
 </p>
 
 ## Open Source Contributions
