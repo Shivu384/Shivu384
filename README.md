@@ -68,6 +68,10 @@
   <img src="https://go-skill-icons.vercel.app/api/icons?i=websocket" width="40"/>
 </p>
 
+## Certifications & Achievements
+[![AWS Certified Cloud Practitioner](https://img.shields.io/badge/AWS-Certified_Cloud_Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://aws.amazon.com/verification)
+[![Harvard CS50P](https://img.shields.io/badge/Harvard_CS50-Programming_with_Python-A51C30?style=for-the-badge&logo=python&logoColor=white)](https://cs50.harvard.edu/certificates/)
+
 ## Open Source Contributions
 [![PyVerse](https://img.shields.io/badge/PyVerse-6_Merged_PRs-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/UTSAVS26/PyVerse/pulls?q=is%3Apr+author%3AShivu384+is%3Amerged)
 [![Civix](https://img.shields.io/badge/Civix-4_Merged_PRs-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://github.com/HarshS16/Civix/pulls?q=is%3Apr+author%3AShivu384+is%3Amerged)
