@@ -65,6 +65,12 @@
 
 ## Featured Projects
 
+### [ShopyCart](https://github.com/Shivu384/e-commerce)
+
+> A production-grade, full-stack ecommerce platform built end to end, from database design to AI features to DevOps. A Django 5.1 + DRF backend and a Next.js 16 frontend with JWT auth via HttpOnly-cookie proxying, pgvector **semantic search** with local sentence-transformers, and a streaming **RAG chatbot** on Groq. Redis caching with signal-based invalidation, Celery workers for async emails and PDF invoices, Paytm payments, nginx, Docker Compose, Kubernetes manifests with HPA autoscaling, CI/CD with Trivy image scanning, Locust load tests, and Sentry observability.
+
+`Django + DRF` `Next.js 16` `PostgreSQL + pgvector` `RAG` `Redis` `Celery` `Docker` `Kubernetes` `GitHub Actions`
+
 ### [OmniGuard-Vision](https://github.com/Shivu384/gridlock-_flipkart2.0)
 
 > Edge-to-cloud computer vision platform that automates traffic violation detection. A YOLO26n + ByteTrack engine flags helmetless riding, triple riding and illegal parking in real time, while EasyOCR runs in a separate thread pool to capture the offender's license plate without stuttering the video. An async FastAPI backend streams bounding boxes over WebSockets to a React + Vite dashboard with violation history and heatmaps, fully containerised for Hugging Face deployment.
@@ -82,6 +88,12 @@
 > A face-recognition attendance platform with multi-angle face registration stored as pgvector embeddings and real-time recognition over WebSockets. Includes session and class management, role-based access for admins, teachers and students, an analytics dashboard with a 90-day calendar heatmap, CSV exports, audit logging, JWT auth with refresh tokens, and rate limiting.
 
 `Python` `Face Recognition` `pgvector` `WebSockets` `JWT Auth` `RBAC` `Analytics`
+
+### [Verifund](https://github.com/Shivu384/VERIFUND_SPRINTHACKS)
+
+> A peer-to-peer micro-lending platform built at SprintHacks. Borrowers verify identity through an OCR pipeline that reads PAN cards, and a Scikit-learn credit-scoring model rates repayment risk to set interest tiers. Separate borrower and lender dashboards handle loan requests, offers, negotiation, and active-loan portfolios.
+
+`Django` `Python` `OCR` `Scikit-learn` `Credit Scoring` `FinTech` `Hackathon`
 
 ### [MedSafe AI](https://github.com/Shivu384/MED_SAFE_AI)
 
