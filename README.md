@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="./Github%20Banner.png" alt="Shivam Arora banner" width="100%" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:61DAFB&height=220&section=header&text=Shivam%20Arora&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Backend%20Developer%20%E2%80%A2%20Open%20Source&descAlignY=58&descSize=18" width="100%" alt="Shivam Arora header" />
 
 <h1 align="center">Hi 👋, I'm Shivam Arora</h1>
 
@@ -157,6 +155,14 @@
   </picture>
 </p>
 
+## 💬 Dev Quote
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=react" alt="Random dev quote" />
+</p>
+
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Shivu384&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:61DAFB,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer" />
