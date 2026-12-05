@@ -1,4 +1,14 @@
-<h1>Hi 👋, I'm Shivam Arora :)</h1>
+<p align="center">
+  <img src="./Github%20Banner.png" alt="Shivam Arora banner" width="100%" />
+</p>
+
+<h1 align="center">Hi 👋, I'm Shivam Arora</h1>
+
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=61DAFB&center=true&vCenter=true&width=600&lines=AI+Engineer+%7C+Backend+Developer;Building+LLM+%2B+Voice+AI+systems;Django+%C2%B7+FastAPI+%C2%B7+RAG+%C2%B7+Agentic+AI;Open+Source+Contributor" alt="Typing SVG" />
+  </a>
+</p>
 
 
 ### AI Engineer | Backend Developer | Open Source Contributor
@@ -115,9 +125,38 @@
 
 `Python` `Streamlit` `Generative AI` `LLMs` `Healthcare AI`
 
-![Profile views](https://komarev.com/ghpvc/?username=Shivu384&label=Profile%20views&color=0e75b6&style=flat)
-<div align="center"><br>
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Shivu384&theme=react&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Shivu384/Shivu384/main/profile-summary-card-output/react/3-stats.svg" height="180" alt="GitHub stats" />
+  <img src="https://raw.githubusercontent.com/Shivu384/Shivu384/main/profile-summary-card-output/react/1-repos-per-language.svg" height="180" alt="Repos per language" />
+  <img src="https://raw.githubusercontent.com/Shivu384/Shivu384/main/profile-summary-card-output/react/2-most-commit-language.svg" height="180" alt="Most commit language" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Shivu384/Shivu384/main/profile-summary-card-output/react/0-profile-details.svg" alt="Profile details" />
+</p>
+
+<div align="center">
   <img src="https://raw.githubusercontent.com/Shivu384/Shivu384/output/activity-graph.svg"
        height="300"
        alt="Shivam's GitHub Activity Graph" />
 </div>
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shivu384/Shivu384/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shivu384/Shivu384/output/github-snake.svg" />
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Shivu384/Shivu384/output/github-snake.svg" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Shivu384&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
