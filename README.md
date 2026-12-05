@@ -1,5 +1,3 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:61DAFB&height=220&section=header&text=Shivam%20Arora&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Backend%20Developer%20%E2%80%A2%20Open%20Source&descAlignY=58&descSize=18" width="100%" alt="Shivam Arora header" />
-
 <h1 align="center">Hi 👋, I'm Shivam Arora</h1>
 
 <p align="center">
