@@ -20,58 +20,67 @@
  [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivamarora384/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/arorashivam2004) [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116.svg?logo=leetcode&logoColor=black)](https://leetcode.com/u/Shivu384/) [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF.svg?logo=kaggle&logoColor=white)](https://kaggle.com/shivamarora384) [![Portfolio](https://img.shields.io/badge/Portfolio-00C7B7.svg?logo=netlify&logoColor=white)](https://shivamarora384.netlify.app/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shivamarora382004@gmail.com)
 
 # 💻 Tech Stack:
+
 <h3 align="left">Languages and Tools:</h3>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py" width="40"/>
-  <img src="https://skillicons.dev/icons?i=django" width="40"/>
-  <img src="https://skillicons.dev/icons?i=fastapi" width="40"/>
-  <img src="https://skillicons.dev/icons?i=flask" width="40"/>
-  <img src="https://skillicons.dev/icons?i=js" width="40"/>
-  <img src="https://skillicons.dev/icons?i=ts" width="40"/>
-  <img src="https://skillicons.dev/icons?i=nodejs" width="40"/>
-  <img src="https://skillicons.dev/icons?i=react" width="40"/>
-  <img src="https://skillicons.dev/icons?i=nextjs" width="40"/>
-  <img src="https://skillicons.dev/icons?i=vite" width="40"/>
-  <img src="https://skillicons.dev/icons?i=tailwind" width="40"/>
-  <img src="https://skillicons.dev/icons?i=java" width="40"/>
-  <img src="https://skillicons.dev/icons?i=c" width="40"/>
-  <img src="https://skillicons.dev/icons?i=postgres" width="40"/>
-  <img src="https://skillicons.dev/icons?i=mysql" width="40"/>
-  <img src="https://skillicons.dev/icons?i=sqlite" width="40"/>
-  <img src="https://skillicons.dev/icons?i=mongodb" width="40"/>
-  <img src="https://skillicons.dev/icons?i=redis" width="40"/>
-  <img src="https://skillicons.dev/icons?i=supabase" width="40"/>
-  <img src="https://skillicons.dev/icons?i=firebase" width="40"/>
-  <img src="https://skillicons.dev/icons?i=rabbitmq" width="40"/>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=celery" width="40"/>
-  <img src="https://skillicons.dev/icons?i=docker" width="40"/>
-  <img src="https://skillicons.dev/icons?i=kubernetes" width="40"/>
-  <img src="https://skillicons.dev/icons?i=nginx" width="40"/>
-  <img src="https://skillicons.dev/icons?i=githubactions" width="40"/>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=sentry" width="40"/>
-  <img src="https://skillicons.dev/icons?i=gitlab" width="40"/>
-  <img src="https://skillicons.dev/icons?i=git" width="40"/>
-  <img src="https://skillicons.dev/icons?i=linux" width="40"/>
-  <img src="https://skillicons.dev/icons?i=aws" width="40"/>
-  <img src="https://skillicons.dev/icons?i=vercel" width="40"/>
-  <img src="https://skillicons.dev/icons?i=netlify" width="40"/>
-  <img src="https://skillicons.dev/icons?i=heroku" width="40"/>
-  <img src="https://skillicons.dev/icons?i=pytorch" width="40"/>
-  <img src="https://skillicons.dev/icons?i=tensorflow" width="40"/>
-  <img src="https://skillicons.dev/icons?i=sklearn" width="40"/>
-  <img src="https://skillicons.dev/icons?i=opencv" width="40"/>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=jupyter" width="40"/>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=pandas" width="40"/>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=numpy" width="40"/>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=mlflow" width="40"/>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=streamlit" width="40"/>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=langchain" width="40"/>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=huggingface" width="40"/>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=groq" width="40"/>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=claude" width="40"/>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=neo4j" width="40"/>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=websocket" width="40"/>
+  <img src="https://skillicons.dev/icons?i=py" width="40" alt="Python"/>
+  <img src="https://skillicons.dev/icons?i=django" width="40" alt="Django"/>
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/djangorestframework-auto.svg" width="40" alt="Django REST Framework"/>
+  <img src="https://skillicons.dev/icons?i=fastapi" width="40" alt="FastAPI"/>
+  <img src="https://skillicons.dev/icons?i=flask" width="40" alt="Flask"/>
+  <img src="https://skillicons.dev/icons?i=js" width="40" alt="JavaScript"/>
+  <img src="https://skillicons.dev/icons?i=ts" width="40" alt="TypeScript"/>
+  <img src="https://skillicons.dev/icons?i=nodejs" width="40" alt="Node.js"/>
+  <img src="https://skillicons.dev/icons?i=react" width="40" alt="React"/>
+  <img src="https://skillicons.dev/icons?i=nextjs" width="40" alt="Next.js"/>
+  <img src="https://skillicons.dev/icons?i=vite" width="40" alt="Vite"/>
+  <img src="https://skillicons.dev/icons?i=tailwind" width="40" alt="Tailwind CSS"/>
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/html.svg" width="40" alt="HTML"/>
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/css.svg" width="40" alt="CSS"/>
+  <img src="https://skillicons.dev/icons?i=java" width="40" alt="Java"/>
+  <img src="https://skillicons.dev/icons?i=c" width="40" alt="C"/>
+  <img src="https://skillicons.dev/icons?i=postgres" width="40" alt="PostgreSQL"/>
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/neon-auto.svg" width="40" alt="Neon"/>
+  <img src="https://skillicons.dev/icons?i=mysql" width="40" alt="MySQL"/>
+  <img src="https://skillicons.dev/icons?i=sqlite" width="40" alt="SQLite"/>
+  <img src="https://skillicons.dev/icons?i=mongodb" width="40" alt="MongoDB"/>
+  <img src="https://skillicons.dev/icons?i=redis" width="40" alt="Redis"/>
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/neo4j-auto.svg" width="40" alt="Neo4j"/>
+  <img src="https://skillicons.dev/icons?i=supabase" width="40" alt="Supabase"/>
+  <img src="https://skillicons.dev/icons?i=firebase" width="40" alt="Firebase"/>
+  <img src="https://skillicons.dev/icons?i=rabbitmq" width="40" alt="RabbitMQ"/>
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/celery-auto.svg" width="40" alt="Celery"/>
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/websocket-auto.svg" width="40" alt="WebSocket"/>
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/jwt-auto.svg" width="40" alt="JWT"/>
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/swagger-auto.svg" width="40" alt="Swagger"/>
+  <img src="https://skillicons.dev/icons?i=docker" width="40" alt="Docker"/>
+  <img src="https://skillicons.dev/icons?i=kubernetes" width="40" alt="Kubernetes"/>
+  <img src="https://skillicons.dev/icons?i=nginx" width="40" alt="Nginx"/>
+  <img src="https://skillicons.dev/icons?i=githubactions" width="40" alt="GitHub Actions"/>
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/sentry.svg" width="40" alt="Sentry"/>
+  <img src="https://skillicons.dev/icons?i=git" width="40" alt="Git"/>
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/github-auto.svg" width="40" alt="GitHub"/>
+  <img src="https://skillicons.dev/icons?i=gitlab" width="40" alt="GitLab"/>
+  <img src="https://skillicons.dev/icons?i=linux" width="40" alt="Linux"/>
+  <img src="https://skillicons.dev/icons?i=aws" width="40" alt="AWS"/>
+  <img src="https://skillicons.dev/icons?i=vercel" width="40" alt="Vercel"/>
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/render-auto.svg" width="40" alt="Render"/>
+  <img src="https://skillicons.dev/icons?i=netlify" width="40" alt="Netlify"/>
+  <img src="https://skillicons.dev/icons?i=heroku" width="40" alt="Heroku"/>
+  <img src="https://skillicons.dev/icons?i=pytorch" width="40" alt="PyTorch"/>
+  <img src="https://skillicons.dev/icons?i=tensorflow" width="40" alt="TensorFlow"/>
+  <img src="https://skillicons.dev/icons?i=sklearn" width="40" alt="Scikit-learn"/>
+  <img src="https://skillicons.dev/icons?i=opencv" width="40" alt="OpenCV"/>
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/jupyter-auto.svg" width="40" alt="Jupyter"/>
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/pandas-auto.svg" width="40" alt="Pandas"/>
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/numpy-auto.svg" width="40" alt="NumPy"/>
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/mlflow-auto.svg" width="40" alt="MLflow"/>
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/streamlit-auto.svg" width="40" alt="Streamlit"/>
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/langchain-auto.svg" width="40" alt="LangChain"/>
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/huggingface-auto.svg" width="40" alt="Hugging Face"/>
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/groq-auto.svg" width="40" alt="Groq"/>
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/claude-auto.svg" width="40" alt="Claude"/>
 </p>
 
 ## Certifications & Achievements
